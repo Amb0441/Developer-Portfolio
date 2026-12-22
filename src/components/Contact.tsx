@@ -87,7 +87,7 @@ export function Contact() {
         <h2>Write to me about a project or a role</h2>
         <div className="contact">
           <div>
-            <p className="lead">I am available for work and based in Baguio City, Philippines.</p>
+            <p className="lead">Available for work. Based in Baguio City, Philippines.</p>
             <ul className="contact__ways">
               <li>
                 <a href={`mailto:${profile.email}`}>{profile.email}</a>
@@ -111,8 +111,7 @@ export function Contact() {
                 Your email is ready to send
               </h3>
               <p>
-                Your mail app should have opened with the message filled in. Press send there and it reaches me. If nothing
-                opened, use one of these.
+                Your mail app should have opened with the message filled in. If not, use one of these.
               </p>
               <a className="button button--ink" href={email.gmail} target="_blank" rel="noopener noreferrer">
                 Open in Gmail

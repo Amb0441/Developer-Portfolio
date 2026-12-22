@@ -65,8 +65,8 @@ export function Hero({ onOpenResume }: { onOpenResume: () => void }) {
           <span>Anthony</span> <span>Ballestra</span>
         </h1>
         <p className="hero__lead">
-          Full-stack and mobile developer in Baguio City, Philippines. I lead the development of DMHandlers, an AI
-          assistant that answers salon messages and books the appointments.
+          Full-stack and mobile developer in Baguio City, Philippines. Lead developer of DMHandlers, an AI assistant
+          that answers salon messages and books appointments.
         </p>
         <div className="hero__actions">
           <a href="#projects" className="button button--light">

@@ -4,13 +4,13 @@ const path = [
     place: 'DMHandlers and CallHandlers',
     period: 'November 2026 – Present',
     detail:
-      'I am the lead developer of DMHandlers, from the web and iPhone apps to the AI agent and its booking integrations. At CallHandlers I work alongside the team to improve the website and client portal.',
+      'Lead developer of DMHandlers, from the web and iPhone apps to the AI agent. At CallHandlers, I work alongside the team to improve the website and client portal.',
   },
   {
     role: 'Web Developer',
     place: 'Freelance',
     period: 'August – November 2026',
-    detail: 'I designed and launched responsive client websites, from the first layout to production.',
+    detail: 'Designed and launched responsive client websites, from first layout to production.',
   },
   {
     role: 'BS Information Technology, ERP major',
@@ -22,13 +22,13 @@ const path = [
     role: 'Full Stack Developer Intern',
     place: 'Moneytrees',
     period: 'July – August 2026',
-    detail: 'I built SafeClinic, a React CRM and React Native app for intake, scheduling and clinical records.',
+    detail: 'Built SafeClinic, a React CRM and React Native app for intake, scheduling and clinical records.',
   },
   {
     role: 'PC Building and Troubleshooting',
     place: 'Freelance',
     period: 'April 2020 – December 2022',
-    detail: 'I assembled custom PCs, upgraded hardware and traced hardware and software faults.',
+    detail: 'Assembled custom PCs, upgraded hardware and fixed hardware and software faults.',
   },
 ];
 

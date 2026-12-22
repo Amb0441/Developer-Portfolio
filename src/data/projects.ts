@@ -34,7 +34,7 @@ export const current: Project[] = [
     title: 'DMHandlers',
     kind: 'AI assistant for salon messages',
     description:
-      'An AI assistant that answers a salon\'s Instagram, Facebook and WhatsApp messages and books appointments into the booking system the salon already uses. I am the lead developer: I build and run the web app, the iPhone app, the backend and the AI agent.',
+      'Answers a salon\'s Instagram, Facebook and WhatsApp messages and books appointments into its booking system. As lead developer, I build and run the web app, iPhone app, backend and AI agent.',
     tech: ['TypeScript', 'React', 'Vite', 'TanStack Query', 'Expo', 'React Native', 'Zustand', 'Node.js', 'Supabase', 'Docker', 'Claude API', 'n8n', 'Playwright', 'Redis', 'Python'],
     links: [
       { label: 'Open the site', url: 'https://dmhandlers.com' },
@@ -50,7 +50,7 @@ export const current: Project[] = [
     title: 'CallHandlers',
     kind: 'AI receptionist for salon calls',
     description:
-      'An AI receptionist that picks up when the salon can\'t and books the caller in. I work alongside the team to improve the public website and the client portal.',
+      'Picks up the calls a salon misses and books the caller in. I work alongside the team to improve the website and client portal.',
     tech: ['TypeScript', 'React', 'Vite', 'Tailwind', 'React Router', 'TanStack Query', 'Supabase', 'Playwright'],
     links: [{ label: 'Open the site', url: 'https://www.callhandlers.io' }],
     // The client portal's own preview: a made-up salon, no real callers.
@@ -63,10 +63,10 @@ export const current: Project[] = [
 export const duties = [
   { name: 'Web apps', tools: 'React, TypeScript, Vite, Tailwind CSS, TanStack Query, Zustand' },
   { name: 'iPhone app', tools: 'React Native, Expo, Expo Router, Reanimated, EAS Build, TestFlight' },
-  { name: 'Backend', tools: 'Supabase (Postgres, Auth, Realtime, Edge Functions on Deno), SQL, Node.js' },
+  { name: 'Backend', tools: 'Supabase (Postgres, Auth, Realtime, Edge Functions), SQL, Node.js' },
   { name: 'AI agent', tools: 'Claude API, prompt design, tool calling, automated reply tests' },
   { name: 'Automation', tools: 'n8n, Playwright, Redis, Python' },
-  { name: 'Integrations', tools: 'Instagram, Facebook and WhatsApp, Whop payments, and booking systems such as Fresha, Phorest and Treatwell' },
+  { name: 'Integrations', tools: 'Instagram, Facebook, WhatsApp, Whop payments, and booking systems such as Fresha and Phorest' },
   { name: 'Hosting', tools: 'Docker, Railway, Vercel, GitHub' },
   { name: 'Videos', tools: 'Playwright screen capture, FFmpeg' },
 ];
@@ -77,7 +77,7 @@ export const products: Project[] = [
     title: 'Likharrio',
     kind: 'Artist community',
     description:
-      'A community for Cordilleran artists and the people who follow their work. Artists showcase, sell and post events; fans browse, save and message. My capstone, built in a team of three with me as the full-stack developer.',
+      'Cordilleran artists showcase and sell their work and post events; fans browse, save and message. My capstone, where I was the full-stack developer in a team of three.',
     tech: ['Expo', 'React Native', 'TypeScript', 'Zustand', 'TanStack Query', 'Firebase', 'Cloudinary'],
     links: [
       { label: 'Open the app', url: 'https://likharrio-82864.web.app' },
@@ -90,9 +90,9 @@ export const products: Project[] = [
   {
     id: 'pulse-market',
     title: 'Pulse Market',
-    kind: 'Neighbourhood marketplace',
+    kind: 'Neighborhood marketplace',
     description:
-      'A marketplace for the Philippines that starts from a pin. You see what is for sale nearby, message the seller in the app and pick it up. No shipping, no bidding.',
+      'A map-first marketplace for the Philippines: see what is for sale nearby, message the seller and pick it up. No shipping, no bidding.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'TanStack Query', 'Leaflet', 'Node.js', 'Express', 'Bun', 'Supabase', 'Cloudinary'],
     links: [
       { label: 'Open the site', url: 'https://pulse-market-eh1.pages.dev/' },
@@ -106,7 +106,7 @@ export const products: Project[] = [
     title: 'SafeClinic',
     kind: 'Clinic directory and CRM',
     description:
-      'A directory that helps people find legally registered aesthetic clinics, with a CRM behind it for intake, scheduling and clinical records. Built during my internship at Moneytrees.',
+      'A directory of legally registered aesthetic clinics, with a CRM for intake, scheduling and clinical records. Built during my internship at Moneytrees.',
     tech: ['React', 'Vite', 'Expo', 'Firebase'],
     // Both public addresses (safe-clinic-8a49e-app and -web) returned 404 on 22 December 2026.
     // Add them back here when the hosting is live again.
@@ -121,7 +121,7 @@ export const websites: Project[] = [
     title: 'NorthLine',
     kind: 'Cairns real estate',
     description:
-      'An agency site for buying, selling, leasing and property management, with listings, appraisals and a named contact on every file. Sample data and branding, not a real agency.',
+      'An agency site for buying, selling, leasing and property management, with listings and appraisals. Sample data, not a real agency.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind'],
     links: [
       { label: 'Open the site', url: 'https://amb0441.github.io/NorthLine/' },
@@ -135,7 +135,7 @@ export const websites: Project[] = [
     title: 'Marlowe',
     kind: 'Brow atelier',
     description:
-      'A studio site for a brow atelier in Subiaco, Perth: services, gallery, products, booking and aftercare in an editorial layout.',
+      'A site for a brow studio in Subiaco, Perth, with services, a gallery, products, booking and aftercare.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Motion'],
     links: [
       { label: 'Open the site', url: 'https://amb0441.github.io/Marlowe-Brow-Atelier/' },
@@ -149,7 +149,7 @@ export const websites: Project[] = [
     title: 'Banned 1985',
     kind: 'Air Jordan 1 archive',
     description:
-      'An interactive case study of the 1985 "Banned" Air Jordan 1: its history, its marketing and what it changed. Written in plain HTML and CSS.',
+      'An interactive case study of the 1985 "Banned" Air Jordan 1: its history, marketing and impact. Plain HTML and CSS.',
     tech: ['HTML', 'CSS'],
     links: [
       { label: 'Open the site', url: 'https://banned-aj-1-1985.vercel.app' },
@@ -163,7 +163,7 @@ export const websites: Project[] = [
     title: 'Zahra',
     kind: 'Lebanese restaurant',
     description:
-      'A site for a Lebanese kitchen and shisha lounge in Surry Hills, with a menu, reservations, a waitlist, banquet enquiries and online ordering.',
+      'A site for a Lebanese restaurant and shisha lounge in Surry Hills, with a menu, reservations, a waitlist and online ordering.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Motion'],
     links: [
       { label: 'Open the site', url: 'https://amb0441.github.io/Zahra-Lebanese-restaurant/' },
@@ -177,7 +177,7 @@ export const websites: Project[] = [
     title: 'Peakstone',
     kind: 'Real estate',
     description:
-      'A mock agency with sample listings, auctions, inquiries and contact flows. The names, reviews and branding are fictional.',
+      'A mock real estate agency with listings, auctions and inquiry forms. All names and reviews are fictional.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Motion'],
     links: [
       { label: 'Open the site', url: 'https://amb0441.github.io/PeakStone/' },
@@ -191,7 +191,7 @@ export const websites: Project[] = [
     title: 'Vela Atelier',
     kind: 'Kitchen and bathroom shop',
     description:
-      'A fictional storefront with catalogues, product pages, a cart, consult booking, a planning studio and scripted support chat. Nothing is for sale.',
+      'A fictional storefront with catalogs, product pages, a cart, consultation booking and scripted support chat. Nothing is for sale.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Motion'],
     links: [
       { label: 'Open the site', url: 'https://amb0441.github.io/Vela-Atelier---Kitchen-Bathroom-Fixtures/' },
@@ -205,7 +205,7 @@ export const websites: Project[] = [
     title: 'North Reef',
     kind: 'Property search',
     description:
-      'A mock property site with search, team and office pages, appraisals, calculators, a maintenance portal and an on-site assistant. Sample data only.',
+      'A mock property site with search, appraisals, calculators, a maintenance portal and an on-site assistant. Sample data only.',
     tech: ['React', 'TypeScript', 'Vite', 'Tailwind', 'React Router', 'Motion'],
     links: [
       { label: 'Open the site', url: 'https://amb0441.github.io/North-Reef/' },

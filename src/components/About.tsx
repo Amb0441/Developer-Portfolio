@@ -16,9 +16,8 @@ export function About() {
           />
           <div className="about__text">
             <p className="lead">
-              I started in 2020, assembling and repairing computers. Since then I have finished a degree in Information
-              Technology at the University of the Cordilleras, majoring in ERP, and moved to building the software that
-              runs on them.
+              I started in 2020, building and repairing computers. I have since earned an IT degree from the University of
+              the Cordilleras and moved on to building software.
             </p>
             <Experience />
           </div>

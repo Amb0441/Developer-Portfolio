@@ -186,7 +186,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                 </div>
                 <p className="resume-doc-meta">Moneytrees</p>
                 <ul className="resume-doc-list">
-                  <li>Built Safe Clinic, a React CRM and React Native app for intake, scheduling, and clinical records.</li>
+                  <li>Built SafeClinic, a React CRM and React Native app for intake, scheduling, and clinical records.</li>
                   <li>Integrated REST APIs and Firebase so web and mobile records stayed in sync.</li>
                   <li>Supported Agile delivery from layout and API integration through QA and GitHub, under NDA.</li>
                 </ul>

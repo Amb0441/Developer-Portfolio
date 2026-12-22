@@ -28,7 +28,7 @@ export function Skills() {
         <div className="grid-layout">
           <div className="grid-layout__text">
             <p className="lead">
-              Every filled square is a tool I used in that project, so you can see where each one was put to work.
+              A filled square means I used that tool in that project.
             </p>
             <h3>Also in my resume</h3>
             <p className="also">{alsoUsed.join(', ')}</p>
