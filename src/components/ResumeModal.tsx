@@ -9,10 +9,12 @@ type ResumeModalProps = {
 const portfolioUrl = 'https://anthony-ballesatra.vercel.app/';
 
 const skillGroups = [
-  { label: 'Languages', items: 'TypeScript, JavaScript' },
-  { label: 'Web and Mobile', items: 'React, React Native, Next.js, Expo, Tailwind CSS, Vite' },
-  { label: 'Backend', items: 'Node.js, Express, REST APIs, Socket.io' },
-  { label: 'Data and Media', items: 'Firebase, Supabase, PostGIS, Cloudinary' },
+  { label: 'Languages', items: 'TypeScript, JavaScript, SQL, Python' },
+  { label: 'Web and Mobile', items: 'React, React Native, Next.js, Expo, Tailwind CSS, Vite, TanStack Query, Zustand' },
+  { label: 'AI and Automation', items: 'Claude API, prompt design, tool calling, n8n, Playwright' },
+  { label: 'Backend', items: 'Node.js, Express, Supabase Edge Functions (Deno), REST APIs, Socket.io' },
+  { label: 'Data and Media', items: 'Supabase (Postgres), Firebase, PostGIS, Redis, Cloudinary' },
+  { label: 'Hosting', items: 'Docker, Railway, Vercel, EAS Build, TestFlight' },
   { label: 'Tools', items: 'Git, GitHub, Cursor, Claude, Gemini AI Studio, OpenCode' },
   { label: 'Practices', items: 'Agile delivery, API integration, QA testing, client communication' },
 ];
@@ -97,7 +99,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
         className="resume-sheet relative z-10 w-full max-w-[8.5in] max-h-[92vh] overflow-hidden flex flex-col rounded-t-3xl sm:rounded-2xl bg-[#fff] text-[#111] border border-border shadow-2xl"
       >
         <div className="no-print flex items-center justify-between gap-3 px-5 sm:px-8 py-4 border-b border-neutral-200 bg-white shrink-0">
-          <p id="resume-title" className="font-serif text-xl sm:text-2xl text-[#111]">Resume</p>
+          <p id="resume-title" className="text-xl font-semibold text-[#111]">Resume</p>
           <div className="flex items-center gap-2">
             <button
               type="button"
@@ -124,13 +126,12 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
           <article className="resume-document">
             <header className="resume-doc-header">
               <h2>Anthony Ballestra</h2>
-              <p className="resume-doc-role">Full Stack Web Developer</p>
+              <p className="resume-doc-role">Full-Stack &amp; Mobile Developer | AI &amp; Automation</p>
               <p className="resume-doc-contact">
                 <span>Baguio City, Philippines</span>
                 <span aria-hidden="true"> | </span>
                 <span>+63 946 187 4503</span>
-              </p>
-              <p className="resume-doc-contact">
+                <span aria-hidden="true"> | </span>
                 <a href={portfolioUrl}>{portfolioUrl}</a>
               </p>
             </header>
@@ -138,7 +139,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
             <section>
               <h3>Professional Summary</h3>
               <p>
-                Full stack developer who builds React web applications and React Native mobile apps with Node.js REST APIs. Delivered clinic software, an artist platform, and a marketplace from database design through deployment with TypeScript, Firebase, Supabase, PostGIS, Socket.io, and Cloudinary.
+                Full-stack and mobile developer who works in AI and automation. Lead developer of DMHandlers, an AI assistant that answers salon messages and books appointments into the salon's own booking system. Has also delivered clinic software, an artist platform, and a marketplace, from database design through deployment.
               </p>
             </section>
 
@@ -158,13 +159,24 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
               <h3>Professional Experience</h3>
               <div className="resume-doc-entry">
                 <div className="resume-doc-row">
+                  <p className="resume-doc-strong">Full-Stack and Mobile Developer, AI and Automation</p>
+                  <p className="resume-doc-date">November 2026 – Present</p>
+                </div>
+                <p className="resume-doc-meta">DMHandlers (lead developer) and CallHandlers</p>
+                <ul className="resume-doc-list">
+                  <li>Build and run the DMHandlers web app, iPhone app (on the App Store), backend, AI agent, and automations with React, React Native, TypeScript, Supabase, Node.js, n8n, Claude API, and Docker.</li>
+                  <li>Connected Instagram, Facebook, WhatsApp, Whop payments, and booking systems such as Fresha, Phorest, and Treatwell.</li>
+                  <li>Work alongside the CallHandlers team to improve its public website and client portal.</li>
+                </ul>
+              </div>
+              <div className="resume-doc-entry">
+                <div className="resume-doc-row">
                   <p className="resume-doc-strong">Web Developer</p>
-                  <p className="resume-doc-date">August 2026 – Present</p>
+                  <p className="resume-doc-date">August 2026 – November 2026</p>
                 </div>
                 <p className="resume-doc-meta">Freelance</p>
                 <ul className="resume-doc-list">
-                  <li>Design and launch responsive client websites, from UI layout through production.</li>
-                  <li>Develop interfaces with React, TypeScript, JavaScript, Tailwind CSS, and Vite.</li>
+                  <li>Designed and launched responsive client websites, from UI layout through production, with React, TypeScript, JavaScript, Tailwind CSS, and Vite.</li>
                 </ul>
               </div>
               <div className="resume-doc-entry">
